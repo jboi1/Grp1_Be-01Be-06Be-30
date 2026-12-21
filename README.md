@@ -7,12 +7,11 @@
 
 ### Project Description:
 
-This project is a web-based RPG centralized around practicing math skills, which will most likely be needed by anyone and everyone who wants to polish up on their math skills or wants to learn some new math. In the game, the player will fight against monsters, who have randomly generated math questions attached to their bodies, in waves by finding the answer to the question found on each monster. The question topics and/or difficulties can be chosen by the player to hone their skills on a certain topic or level. If the player doesn't kill monsters quickly enough, the monsters may reach the player and deal damage to the player until they die and the game ends. As the game progresses, the monsters have more health, deal more damage to the player, and show more difficult questions. However, the player also gets new weapons, which amplify their damage output such that the rarer it is, the bigger the damage the player deals per attack, every 5 waves, and items that may increase their maximum health, heal them, or increase their luck, every 2 waves. When the player reaches game over, like an arcade game, they will be asked to give a username, so they can be put on the leaderboard so the players can be ranked by how many waves they have completed.
+This project is a web-based RPG centralized around practicing math skills, which will most likely be needed by anyone and everyone who wants to polish up on their math skills or wants to learn some new math. In the game, the player will fight against monsters, who have randomly generated math questions attached to their bodies, in waves by finding the answer to the question found on each monster. The question topics and/or difficulties can be chosen by the player to hone their skills on a certain topic or level. If the player doesn't kill monsters quickly enough, the monsters may reach the player and deal damage to the player until they die and the game ends. As the game progresses, the monsters have more health, deal more damage to the player, and show more difficult questions. However, the player also gets new weapons, which amplify their damage output such that the rarer it is, the bigger the damage the player deals per attack, every 5 waves, and items (eg. Lucky Charms, Food, Potions) that may increase their maximum health, heal them, or increase their luck, every 2 waves. When the player reaches game over, like an arcade game, they will be asked to give a username, so they can be put on the leaderboard so the players can be ranked by how many waves they have completed.
 
 **Class Diagram**
 
-![Diagram](https://files.catbox.moe/5cy9qb.png)
-<!-- add: difficulty to Question (?), username to Player, Admin inheriting from Player -->
+![Diagram](https://files.catbox.moe/0lrjwp.png)
 
 ### Goals:
 
